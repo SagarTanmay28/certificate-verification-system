@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Login | CertVerify</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body class="auth-bg">
+
+<div class="auth-wrapper">
+  <div class="auth-card glass fade-in">
+
+    <div class="auth-left">
+      <h2>Welcome Back</h2>
+      <p>Secure login to access certificate verification services</p>
+
+      <form action="/login" method="POST">
+        <input type="email" name="email" placeholder="Email Address" required>
+        <input type="password" name="password" placeholder="Password" required>
+        <button type="submit">Login</button>
+      </form>
+
+      <p class="switch">
+        Don’t have an account? <a href="/register">Register</a>
+      </p>
+    </div>
+
+    <div class="auth-right">
+      <img src="https://images.unsplash.com/photo-1606326608606-aa0b62935f2b" alt="Secure Login">
+    </div>
+
+  </div>
+</div>
+
+</body>
+</html>
+
+

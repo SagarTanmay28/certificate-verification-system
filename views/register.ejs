@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Register | CertVerify</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body class="auth-bg">
+
+<div class="auth-wrapper">
+  <div class="auth-card glass fade-in">
+
+    <div class="auth-left">
+      <h2>Create Your Account</h2>
+      <p>Register to verify and manage certificates securely</p>
+
+      <form action="/register" method="POST">
+        <input type="text" name="name" placeholder="Full Name" required>
+        <input type="email" name="email" placeholder="Email Address" required>
+        <input type="password" name="password" placeholder="Password" required>
+
+        <select name="role">
+          <option value="user">Student</option>
+          <option value="admin">Admin</option>
+        </select>
+
+        <button type="submit">Register</button>
+      </form>
+
+      <p class="switch">
+        Already have an account? <a href="/login">Login</a>
+      </p>
+    </div>
+
+    <div class="auth-right">
+      <img src="https://images.unsplash.com/photo-1581092334651-ddf26d9d9b8c" alt="Register">
+    </div>
+
+  </div>
+</div>
+
+</body>
+</html>
+
+

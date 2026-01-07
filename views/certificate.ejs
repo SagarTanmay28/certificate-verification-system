@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Certificate</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<div class="container">
+  <h2>Certificate Details</h2>
+  <p><b>Name:</b> <%= cert.studentName %></p>
+  <p><b>Domain:</b> <%= cert.domain %></p>
+  <p><b>Duration:</b> <%= cert.startDate %> - <%= cert.endDate %></p>
+  <a href="/certificate/download/<%= cert.certificateId %>">Download PDF</a>
+</div>
+
+</body>
+</html>
